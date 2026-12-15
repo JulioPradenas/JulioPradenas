@@ -4,7 +4,7 @@
 
 Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan los problemas donde el dato no alcanza a simple vista: forecasting con incertidumbre, riesgo, anomalías, geodatos y agentes que responden con evidencia. Tengo más de 5 años en BI y analítica, y formación en Biología y Data Analytics.
 
-**Disponible para roles de Data Scientist / Applied AI en Chile (Santiago, Concepción o remoto).** Actualmente estoy cerrando FAN y Price Intelligence.
+**Disponible para roles de Data Scientist / Applied AI en Chile (Santiago, Concepción o remoto).** Actualmente en curso: FAN y Price Intelligence.
 
 ---
 
@@ -17,7 +17,7 @@ Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan
 | **[Agente WhatsApp](https://github.com/JulioPradenas/agente-comercio-whatsapp)** | Retail / Agentes | Agente multiagente con router, tools, RAG, memoria y guardrails | 30/30 rutas y herramientas; 16/16 adversarial; 80% contención; US$0,0011 por conversación | [KPIs](https://datastudio.google.com/s/iz6B29uACno) |
 | **[Hierarchical Forecasting](https://github.com/JulioPradenas/Hierarchical-Demand-Forecasting-System)** | Retail / Forecasting | Pronóstico jerárquico a 6 niveles con LightGBM, MinT y conformal | 3.049 series; MASE -14,8%; 135 tests | [Streamlit](https://hierarchical-demand-forecasting-system.streamlit.app/) |
 | **[Anomaly detection + LLM](https://github.com/JulioPradenas/anomaly-detection-llm)** | ITOps / MLOps | Detección de anomalías en 4,7M eventos + agente de investigación con herramientas | LOF F1 0,947; 90 tests; Evidently y MLflow | [Streamlit](https://anomaly-detection-llm.streamlit.app/) |
-| **[Document authentication CV](https://github.com/JulioPradenas/document-authentication-cv)** | Visión computacional | EfficientNet-B0 + Grad-CAM para detectar documentos falsificados | 272 tests; 87% cobertura; demo en vivo | [Hugging Face](https://huggingface.co/spaces/Pradnas/document-authentication-dashboard) |
+| **[Document authentication CV](https://github.com/JulioPradenas/document-authentication-cv)** | Visión computacional | EfficientNet-B0 + Grad-CAM para autenticación documental (dataset sintético) | 272 tests; 87% cobertura; demo en vivo | [Hugging Face](https://huggingface.co/spaces/Pradnas/document-authentication-dashboard) |
 
 ## En curso
 
