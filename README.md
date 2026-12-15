@@ -1,66 +1,69 @@
-## Julio Pradenas — Data Scientist
+<h1 align="center">Julio Pradenas</h1>
+<p align="center"><b>Data Scientist | Applied AI | Decision Systems</b></p>
+<p align="center">Concepción, Chile · Santiago / remoto · <a href="mailto:pradnas@gmail.com">pradnas@gmail.com</a> · <a href="https://www.linkedin.com/in/jpradenas/">LinkedIn</a></p>
 
-Sistemas ML end-to-end: desde feature engineering hasta APIs en producción,
-con foco en detección de anomalías, forecasting jerárquico y LLMs locales.
+Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan los problemas donde el dato no alcanza a simple vista: forecasting con incertidumbre, riesgo, anomalías, geodatos y agentes que responden con evidencia. Tengo más de 5 años en BI y analítica, y formación en Biología y Data Analytics.
 
-Magíster en Data Science · Universidad de Tasmania · Beca ANID  
-Actualmente: Data Scientist en el sector energía solar (Azure ML · Power BI)
-
----
-
-### Proyectos de portafolio
-
-| Proyecto | Qué resuelve | Resultado clave | Demo |
-|---|---|---|---|
-| [fraude-tarjeta-credito](https://github.com/JulioPradenas/fraude-tarjeta-credito) | Detección de fraude con costo asimétrico y threshold tuning | LightGBM + XGBoost · FastAPI · 44 tests | [▶ Demo](https://fraude-tarjeta-credito-aihjjcieya3vfgw8u92ige.streamlit.app/) |
-| [staff-sizing-portfolio](https://github.com/JulioPradenas/staff-sizing-portfolio) | Analítica de dotación de personal y planificación de headcount | BigQuery · GCP · Looker Studio | [▶ Demo](https://datastudio.google.com/s/v0nebmXHLEM) |
-| [latam-uniforms-portfolio](https://github.com/JulioPradenas/latam-uniforms-portfolio) | Forecast de demanda y plan de compra de uniformes · aerolínea LATAM | BigQuery · forecast 3 escenarios · safety stock 95% · plan de 14.838 u | [▶ Demo](https://lookerstudio.google.com/reporting/e06687b5-e038-4316-94be-3739edc206b8/page/srjsF) |
-| [meli-shipping-forecast](https://github.com/JulioPradenas/meli-shipping-forecast) | Demanda de envíos · 27 estados · dataset Olist | WAPE 0.4042 · conformal prediction · Streamlit deployado | [▶ Demo](https://meli-shipping-forecast.streamlit.app/) |
-| [credit-scoring-ml](https://github.com/JulioPradenas/credit-scoring-ml) | Scoring crediticio end-to-end: scorecard WoE/IV + XGBoost, score estilo FICO, explicabilidad SHAP | AUC-ROC = 0.866 · Optuna · FastAPI · Streamlit deployado | [▶ Demo](https://credit-scoring-ml-vzrhysf4yc82rka48vzptk.streamlit.app) |
-| [anomaly-detection-llm](https://github.com/JulioPradenas/anomaly-detection-llm) | Detección de anomalías en logs IT + agente LLM con memoria | F1 = 0.947 · LOF · LangGraph · Evidently · 90 tests | ![local](https://img.shields.io/badge/local-6C757D?style=flat) |
+**Disponible para roles de Data Scientist / Applied AI en Chile (Santiago, Concepción o remoto).** Actualmente estoy cerrando FAN y Price Intelligence.
 
 ---
 
-### Stack
+## Selected work
 
-**ML & modelado**
+| Proyecto | Industria | Qué demuestra | Resultado | Demo |
+|---|---|---|---|---|
+| **[Radar normativo CMF](https://github.com/JulioPradenas/radar-normativo-cmf)** | Regtech / Fintech | Grafo de normas + RAG híbrido + agente LangGraph con citas validadas | Eval de 27 preguntas; exact match de citas 1,00; recall@3 1,00; costo 0 con free tier | [Guía de demo](https://github.com/JulioPradenas/radar-normativo-cmf/blob/main/docs/demo.md) |
+| **[Relaves](https://github.com/JulioPradenas/relaves-exposicion-chile)** | Minería / Geoespacial | Índice de exposición de 839 depósitos con 1.000 escenarios Monte Carlo, API y mapa | 831 depósitos rankeados; exposición ≠ probabilidad de falla | [Runbook](https://github.com/JulioPradenas/relaves-exposicion-chile/blob/main/docs/07_runbook.md) |
+| **[Agente WhatsApp](https://github.com/JulioPradenas/agente-comercio-whatsapp)** | Retail / Agentes | Agente multiagente con router, tools, RAG, memoria y guardrails | 30/30 rutas y herramientas; 16/16 adversarial; 80% contención; US$0,0011 por conversación | [KPIs](https://datastudio.google.com/s/iz6B29uACno) |
+| **[Hierarchical Forecasting](https://github.com/JulioPradenas/Hierarchical-Demand-Forecasting-System)** | Retail / Forecasting | Pronóstico jerárquico a 6 niveles con LightGBM, MinT y conformal | 3.049 series; MASE -14,8%; 135 tests | [Streamlit](https://hierarchical-demand-forecasting-system.streamlit.app/) |
+| **[Anomaly detection + LLM](https://github.com/JulioPradenas/anomaly-detection-llm)** | ITOps / MLOps | Detección de anomalías en 4,7M eventos + agente de investigación con herramientas | LOF F1 0,947; 90 tests; Evidently y MLflow | [Streamlit](https://anomaly-detection-llm.streamlit.app/) |
+| **[Document authentication CV](https://github.com/JulioPradenas/document-authentication-cv)** | Visión computacional | EfficientNet-B0 + Grad-CAM para detectar documentos falsificados | 272 tests; 87% cobertura; demo en vivo | [Hugging Face](https://huggingface.co/spaces/Pradnas/document-authentication-dashboard) |
 
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![statsforecast](https://img.shields.io/badge/statsforecast-4A90D9?style=flat&logoColor=white)
-![conformal prediction](https://img.shields.io/badge/conformal_prediction-6C757D?style=flat&logoColor=white)
+## En curso
 
-**LLMs & agentes**
+- **[FAN salmonicultura](https://github.com/JulioPradenas/fan-salmonicultura-chile)** — Alerta temprana de floraciones algales nocivas con clorofila satelital, Copernicus, anomalías y catálogo de eventos con LLM y citas. S2 en curso.
+- **[Price Intelligence de la canasta](https://github.com/JulioPradenas/price-intelligence-canasta)** — Forecasting probabilístico de precios ODEPA, transmisión mayorista → retail y alertas. dbt, Dagster, DuckDB, LightGBM y conformal; fases 1–7 completas.
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logoColor=white)
-![llama3.2](https://img.shields.io/badge/llama3.2-0467DF?style=flat&logo=meta&logoColor=white)
+## Más proyectos
 
-**MLOps**
+| Proyecto | Qué aporta |
+|---|---|
+| [retail-order-sync-hub](https://github.com/JulioPradenas/retail-order-sync-hub) | Outbox + DLQ + MCP server con IAM por scope y audit log: tool layer para agentes |
+| [credit-scoring-ml](https://github.com/JulioPradenas/credit-scoring-ml) | Scorecard WoE/IV + XGBoost, AUC 0,866, SHAP y FastAPI |
+| [fraude-tarjeta-credito](https://github.com/JulioPradenas/fraude-tarjeta-credito) | Fraude con costo asimétrico, PR-AUC y thresholds por costo; 44 tests |
+| [seguros-colectivos-renovacion](https://github.com/JulioPradenas/seguros-colectivos-renovacion) | IBNR, GLM frecuencia-severidad y credibilidad para seguros colectivos |
+| [meli-shipping-forecast](https://github.com/JulioPradenas/meli-shipping-forecast) | 311 tests; forecasting cost-sensitive y conformal |
+| [pricing-health-check-mlc](https://github.com/JulioPradenas/pricing-health-check-mlc) | Auditoría de pricing y simulación de repricing en MercadoLibre Chile |
 
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
-![Evidently](https://img.shields.io/badge/Evidently-ED7D31?style=flat&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-3366FF?style=flat&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**BI / Analytics Engineering:** [staff sizing](https://github.com/JulioPradenas/staff-sizing-portfolio) · [KORA logística](https://github.com/JulioPradenas/kora-logistica-bq) · [Meli Fulfillment](https://github.com/JulioPradenas/meli-fulfillment-bq) · [postventa retail](https://github.com/JulioPradenas/retail-postventa-analytics) · [torre de control](https://github.com/JulioPradenas/torre-control-contact-center) · [ecommerce analytics](https://github.com/JulioPradenas/ecommerce-analytics-pipeline).
 
-**APIs & serving**
+## Stack
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat&logo=pydantic&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+- **Datos:** Python, SQL, BigQuery, dbt, DuckDB, GCP, Azure ML, Databricks.
+- **ML:** LightGBM, XGBoost, scikit-learn, PyTorch, statsforecast, conformal prediction, Optuna, SHAP.
+- **IA y agentes:** LangGraph, LangChain, Gemini, Claude, RAG, pgvector, function calling, MCP, LLM-as-judge.
+- **Producción:** FastAPI, Docker, MLflow, Evidently, GitHub Actions, Langfuse, Streamlit, Looker Studio, Power BI.
 
-**Datos**
+## Cómo trabajo
 
-![DuckDB](https://img.shields.io/badge/DuckDB-FFC906?style=flat&logo=duckdb&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat&logoColor=white)
+- **El dato manda:** incertidumbre explícita, backtesting y validación fuera de tiempo; si el dato no alcanza, se dice.
+- **IA con evidencia:** citas validadas, abstención, guardrails y evaluación. El LLM interpreta; el código y el humano controlan.
+- **Costo y latencia son parte del producto:** tokens, costo por consulta y p95.
+- **Reproducibilidad:** tests, CI, Docker, MLflow/Evidently y README con límites declarados.
+
+## Experiencia
+
+- **Analista BI — CSA Ingeniería** (2023–2025): pipelines ELT en BigQuery, dbt, Looker Studio/Power BI y forecasting para planificación de recursos.
+- **Especialista en Datos y Analítica — BBosch Chile** (2019–2023): gobierno de datos, integración, reportería y automatización.
+- **Analista de Datos Operacionales — Sernapesca** (2018–2019): datos georreferenciados y reportes institucionales.
+
+## Formación
+
+- Licenciatura en Biología, Universidad Católica de la Santísima Concepción.
+- Carrera Data Analyst con Python (280 h), Desafío Latam (2023–2024).
+
+Español nativo · Inglés avanzado (TOEFL).
 
 ---
 
-### Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Julio_Pradenas-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/juliopradenas)
-[![Email](https://img.shields.io/badge/Email-contacto-D14836?style=flat&logo=gmail)](mailto:pradnas@gmail.com)
+<p align="center">¿Conversamos? <a href="mailto:pradnas@gmail.com">pradnas@gmail.com</a> · <a href="https://www.linkedin.com/in/jpradenas/">LinkedIn</a></p>
