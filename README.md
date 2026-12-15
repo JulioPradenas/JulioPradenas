@@ -4,7 +4,7 @@
 
 Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan los problemas donde el dato no alcanza a simple vista: forecasting con incertidumbre, riesgo, anomalías, geodatos y agentes que responden con evidencia. Tengo más de 5 años en BI y analítica, y formación en Biología y Data Analytics.
 
-**Disponible para roles de Data Scientist / Applied AI en Chile (Santiago, Concepción o remoto).** Actualmente en curso: FAN y Price Intelligence.
+**Disponible para roles de Data Scientist / Applied AI en Chile (Santiago, Concepción o remoto).** Actualmente en curso: FAN.
 
 ---
 
@@ -14,15 +14,14 @@ Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan
 |---|---|---|---|---|
 | **[Radar normativo CMF](https://github.com/JulioPradenas/radar-normativo-cmf)** | Regtech / Fintech | Grafo de normas + RAG híbrido + agente LangGraph con citas validadas | Eval de 27 preguntas; exact match de citas 1,00; recall@3 1,00; costo 0 con free tier | [Guía de demo](https://github.com/JulioPradenas/radar-normativo-cmf/blob/main/docs/demo.md) |
 | **[Relaves](https://github.com/JulioPradenas/relaves-exposicion-chile)** | Minería / Geoespacial | Índice de exposición de 839 depósitos con 1.000 escenarios Monte Carlo, API y mapa | 831 depósitos rankeados; exposición ≠ probabilidad de falla | [Runbook](https://github.com/JulioPradenas/relaves-exposicion-chile/blob/main/docs/07_runbook.md) |
+| **[Price Intelligence de la canasta](https://github.com/JulioPradenas/price-intelligence-canasta)** | Retail / Precios | Forecasting probabilístico ODEPA + transmisión mayorista → retail + alertas con FDR y dashboard/API | 1.614 series; MASE 1,647 vs 1,690 AutoARIMA; 322 tests; 44.346 alertas → 170 con FDR | [Dashboard](https://price-intelligence-canasta-api.onrender.com/dashboard) |
 | **[Agente WhatsApp](https://github.com/JulioPradenas/agente-comercio-whatsapp)** | Retail / Agentes | Agente multiagente con router, tools, RAG, memoria y guardrails | 30/30 rutas y herramientas; 16/16 adversarial; 80% contención; US$0,0011 por conversación | [KPIs](https://datastudio.google.com/s/iz6B29uACno) |
 | **[Hierarchical Forecasting](https://github.com/JulioPradenas/Hierarchical-Demand-Forecasting-System)** | Retail / Forecasting | Pronóstico jerárquico a 6 niveles con LightGBM, MinT y conformal | 3.049 series; MASE -14,8%; 135 tests | [Streamlit](https://hierarchical-demand-forecasting-system.streamlit.app/) |
 | **[Anomaly detection + LLM](https://github.com/JulioPradenas/anomaly-detection-llm)** | ITOps / MLOps | Detección de anomalías en 4,7M eventos + agente de investigación con herramientas | LOF F1 0,947; 90 tests; Evidently y MLflow | [Streamlit](https://anomaly-detection-llm.streamlit.app/) |
-| **[Document authentication CV](https://github.com/JulioPradenas/document-authentication-cv)** | Visión computacional | EfficientNet-B0 + Grad-CAM para autenticación documental (dataset sintético) | 272 tests; 87% cobertura; demo en vivo | [Hugging Face](https://huggingface.co/spaces/Pradnas/document-authentication-dashboard) |
 
 ## En curso
 
 - **[FAN salmonicultura](https://github.com/JulioPradenas/fan-salmonicultura-chile)** — Alerta temprana de floraciones algales nocivas con clorofila satelital, Copernicus, anomalías y catálogo de eventos con LLM y citas. S2 en curso.
-- **[Price Intelligence de la canasta](https://github.com/JulioPradenas/price-intelligence-canasta)** — Forecasting probabilístico de precios ODEPA, transmisión mayorista → retail y alertas. dbt, Dagster, DuckDB, LightGBM y conformal; fases 1–7 completas.
 
 ## Más proyectos
 
@@ -34,6 +33,7 @@ Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan
 | [seguros-colectivos-renovacion](https://github.com/JulioPradenas/seguros-colectivos-renovacion) | IBNR, GLM frecuencia-severidad y credibilidad para seguros colectivos |
 | [meli-shipping-forecast](https://github.com/JulioPradenas/meli-shipping-forecast) | 311 tests; forecasting cost-sensitive y conformal |
 | [pricing-health-check-mlc](https://github.com/JulioPradenas/pricing-health-check-mlc) | Auditoría de pricing y simulación de repricing en MercadoLibre Chile |
+| [document-authentication-cv](https://github.com/JulioPradenas/document-authentication-cv) | EfficientNet-B0 + Grad-CAM; 272 tests; demo en Hugging Face |
 
 **BI / Analytics Engineering:** [staff sizing](https://github.com/JulioPradenas/staff-sizing-portfolio) · [KORA logística](https://github.com/JulioPradenas/kora-logistica-bq) · [Meli Fulfillment](https://github.com/JulioPradenas/meli-fulfillment-bq) · [postventa retail](https://github.com/JulioPradenas/retail-postventa-analytics) · [torre de control](https://github.com/JulioPradenas/torre-control-contact-center) · [ecommerce analytics](https://github.com/JulioPradenas/ecommerce-analytics-pipeline).
 
@@ -42,7 +42,7 @@ Construyo sistemas de datos, ML e IA que terminan en una decisión. Me interesan
 - **Datos:** Python, SQL, BigQuery, dbt, DuckDB, GCP, Azure ML, Databricks.
 - **ML:** LightGBM, XGBoost, scikit-learn, PyTorch, statsforecast, conformal prediction, Optuna, SHAP.
 - **IA y agentes:** LangGraph, LangChain, Gemini, Claude, RAG, pgvector, function calling, MCP, LLM-as-judge.
-- **Producción:** FastAPI, Docker, MLflow, Evidently, GitHub Actions, Langfuse, Streamlit, Looker Studio, Power BI.
+- **Producción:** FastAPI, Docker, Dagster, MLflow, Evidently, GitHub Actions, Langfuse, Render, Streamlit, Looker Studio, Power BI.
 
 ## Cómo trabajo
 
